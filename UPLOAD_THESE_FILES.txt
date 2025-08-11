@@ -1,0 +1,21 @@
+📁 FILES TO UPLOAD TO GITHUB:
+
+When uploading to GitHub, drag ALL these files:
+
+✅ pom.xml
+✅ README.md  
+✅ src/ (entire folder)
+✅ build.bat
+✅ EASY_JAR_GUIDE.md
+✅ FREE_METHODS.md
+
+IMPORTANT FILES IN src/:
+✅ src/main/java/com/cursepvp/CursePvpBot.java
+✅ src/main/java/com/cursepvp/BotManager.java  
+✅ src/main/java/com/cursepvp/GUIManager.java
+✅ src/main/resources/plugin.yml
+✅ src/main/resources/config.yml
+
+📦 JUST DRAG YOUR ENTIRE CursePvpBot FOLDER TO GITHUB!
+
+Then follow EASY_JAR_GUIDE.md steps! 🚀

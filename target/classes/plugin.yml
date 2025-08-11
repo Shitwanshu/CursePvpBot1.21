@@ -1,0 +1,24 @@
+name: CursePvpBot
+version: 1.0.0
+main: com.cursepvp.CursePvpBot
+api-version: 1.21
+author: YourName
+description: A PvP bot plugin with enchantment GUI for Minecraft 1.21.1
+
+commands:
+  bot:
+    description: Opens the bot enchantment GUI
+    usage: /bot
+    permission: cursepvpbot.use
+  summonbot:
+    description: Summons the CursePvpBot NPC
+    usage: /summonbot
+    permission: cursepvpbot.summon
+
+permissions:
+  cursepvpbot.use:
+    description: Allows using the bot command
+    default: true
+  cursepvpbot.summon:
+    description: Allows summoning the bot
+    default: op

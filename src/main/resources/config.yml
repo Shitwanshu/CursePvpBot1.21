@@ -1,0 +1,79 @@
+# CursePvpBot Configuration File
+
+# Bot Settings
+bot:
+  # Bot health (default: 40.0)
+  health: 40.0
+  
+  # Bot movement speed (default: 0.3)
+  movement_speed: 0.3
+  
+  # Distance before GUI closes (default: 25)
+  gui_close_distance: 25
+  
+  # Distance before bot despawns (default: 50)
+  despawn_distance: 50
+  
+  # Bot name (supports color codes with &)
+  name: "&c&lCursePvpBot"
+  
+  # Bot skin name (for NPC plugins that support it)
+  skin_name: "marlowww"
+
+# GUI Settings
+gui:
+  # GUI title (supports color codes with &)
+  title: "&6&lMystic Steal GUI Store"
+  
+  # Enable/disable enchantment sounds
+  enchant_sounds: true
+  
+  # Enchantment levels
+  enchantments:
+    protection: 4
+    blast_protection: 4
+    unbreaking: 3
+    mending: 1
+    respiration: 3
+    feather_falling: 4
+
+# Combat Settings
+combat:
+  # Enable totem effects
+  unlimited_totems: true
+  
+  # Enable shield functionality
+  enable_shields: true
+  
+  # Shield duration in ticks (60 ticks = 3 seconds)
+  shield_duration: 60
+  
+  # Enable slow falling ability
+  slow_falling: true
+  
+  # Bot abilities cooldown in ticks
+  ability_cooldown: 20
+
+# Summoning Settings
+summoning:
+  # Require amethyst shard to summon
+  require_amethyst: false
+  
+  # Allow multiple bots per player
+  multiple_bots: false
+  
+  # Maximum number of bots per world
+  max_bots_per_world: 5
+
+# Messages (supports color codes with &)
+messages:
+  bot_summoned: "&aCursePvpBot has been summoned!"
+  bot_summoned_amethyst: "&aCursePvpBot has been summoned using amethyst!"
+  need_amethyst: "&cYou need an amethyst shard to summon the bot!"
+  bot_too_far: "&cCursePvpBot disappeared because you went too far away!"
+  gui_too_far: "&cYou moved too far from the bot! GUI closed."
+  armor_received: "&aYou received enchanted {armor}!"
+  inventory_full: "&eYour inventory is full! Enchanted armor dropped on the ground."
+  click_armor: "&eClick on an armor piece to apply this enchantment!"
+  no_permission: "&cYou don't have permission to use this command!"
+  player_only: "&cThis command can only be used by players!"
